@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polygamy Relationships</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .image-container {
+            position: relative;
+            height: 200px;
+            overflow: hidden;
+        }
+        
+        .image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: filter 2s infinite alternate;
+        }
+        
+        .glow-effect {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle, rgba(255,215,0,0.3) 0%, rgba(255,215,0,0) 70%);
+            opacity: 0;
+            animation: glow 2s infinite alternate;
+        }
+        
+        @keyframes glow {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        .content {
+            padding: 15px;
+        }
+        
+        .title {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #333;
+        }
+        
+        .description {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.4;
+        }
+        
+        .audio-indicator {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            background-color: #4CAF50;
+            border-radius: 50%;
+            margin-left: 8px;
+            animation: pulse 1.5s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.5; }
+            100% { opacity: 1; }
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #888;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Polygamy Relationships Explained</h1>
+        
+        <div class="grid">
+            <!-- Card 1 -->
+            <div class="card" onclick="speakText('Monogamy is outdated', 'monogamy')">
+                <div class="image-container">
+                    <img src="https://picsum.photos/seed/monogamy/300/200.jpg" alt="Monogamy" class="image">
+                    <div class="glow-effect"></div>
+                </div>
+                <div class="content">
+                    <div class="title">Monogamy <span class="audio-indicator"></span></div>
+                    <div class="description">Traditional one-to-one relationships considered outdated by modern standards.</div>
+                </div>
+            </div>
+            
+            <!-- Card 2 -->
+            <div class="card" onclick="speakText('Polygamy is natural', 'polygamy')">
+                <div class="image-container">
+                    <img src="https://picsum.photos/seed/polygamy/300/200.jpg" alt="Polygamy" class="image">
+                    <div class="glow-effect"></div>
+                </div>
+                <div class="content">
+                    <div class="title">Polygamy <span class="audio-indicator"></span></div>
+                    <div class="description">Multiple partners living together in consensual arrangements.</div>
+                </div>
+            </div>
+            
+            <!-- Card 3 -->
+            <div class="card" onclick="speakText('Concubinage vs Adultery', 'concubinage')">
+                <div class="image-container">
+                    <img src="https://picsum.photos/seed/concubinage/300/200.jpg" alt="Concubinage" class="image">
+                    <div class="glow-effect"></div>
+                </div>
+                <div class="content">
+                    <div class="title">Concubinage <span class="audio-indicator"></span></div>
+                    <div class="description">Consensual secondary relationships vs cheating which breaks trust.</div>
+                </div>
+            </div>
+            
+            <!-- Card 4 -->
+            <div class="card" onclick="speakText('Green Flags in Polygamy', 'greenflags')">
+                <div class="image-container">
+                    <img src="https://picsum.photos/seed/greenflags/300/200.jpg" alt="Green Flags" class="image">
+                    <div class="glow-effect"></div>
+                </div>
+                <div class="content">
+                    <div class="title">Green Flags <span class="audio-indicator"></span></div>
+                    <div class="description">Signs of healthy polygamous relationships including communication and consent.</div>
+                </div>
+            </div>
+            
+            <!-- Card 5 -->
+            <div class="card" onclick="speakText('Red Flags in Relationships', 'redflags')">
+                <div class="image-container">
+                    <img src="https://picsum.photos/seed/redflags/300/200.jpg" alt="Red Flags" class="image">
+                    <div class="glow-effect"></div>
+                </div>
+                <div class="content">
+                    <div class="title">Red Flags <span class="audio-indicator"></span></div>
+                    <div class="description">Warning signs like jealousy, dishonesty, and lack of boundaries.</div>
+                </div>
+            </div>
+            
+            <!-- Card 6 -->
+            <div class="card" onclick="speakText('Moving On After Breakups', 'movingon')">
+                <div class="image-container">
+                    <img src="https://picsum.photos/seed/movingon/300/200.jpg" alt="Moving On" class="image">
+                    <div class="glow-effect"></div>
+                </div>
+                <div class="content">
+                    <div class="title">Moving On <span class="audio-indicator"></span></div>
+                    <div class="description">Healing after relationships ends through self-reflection and new connections.</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            Click any card to hear AI voice explanations
+        </div>
+    </div>
+
+    <script>
+        // Initialize speech synthesis
+        const synth = window.speechSynthesis;
+        
+        // Voice data for each card
+        const voiceData = {
+            monogamy: "Monogamy is outdated because it restricts human connection to artificial constraints.",
+            polygamy: "Polygamy is natural as humans are capable of loving multiple people simultaneously.",
+            concubinage: "Concubinage involves mutual agreement while adultery breaks trust and commitment.",
+            greenflags: "Green flags in polygamy include open communication, respect for agreements, and emotional maturity.",
+            redflags: "Red flags include jealousy, possessiveness, and inability to communicate openly.",
+            movingon: "Moving on requires letting go of resentment and focusing on personal growth."
+        };
+        
+        function speakText(text, type) {
+            // Cancel any ongoing speech
+            synth.cancel();
+            
+            // Create speech utterance
+            const utterance = new SpeechSynthesisUtterance(text);
+            
+            // Configure voice properties
+            utterance.rate = 1.0;
+            utterance.pitch = 1.0;
+            utterance.volume = 1.0;
+            
+            // Add event listeners
+            utterance.onstart = () => {
+                console.log(`Starting speech: ${text}`);
+            };
+            
+            utterance.onend = () => {
+                console.log(`Finished speaking: ${text}`);
+            };
+            
+            utterance.onerror = (event) => {
+                console.error("Speech synthesis error:", event.error);
+            };
+            
+            // Speak the text
+            synth.speak(utterance);
+        }
+        
+        // Add additional styling for hue rotation
+        document.addEventListener('DOMContentLoaded', function() {
+            const images = document.querySelectorAll('.image');
+            
+            images.forEach((img, index) => {
+                img.style.filter = `hue-rotate(${index * 60}deg)`;
+                
+                // Add click listener for direct image clicks
+                img.parentElement.addEventListener('click', function(e) {
+                    e.stopPropagation(); // Prevent triggering card click
+                    const cardType = this.closest('.card').getAttribute('onclick').match(/'([^']+)'/)[1];
+                    speakText(voiceData[cardType], cardType);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
